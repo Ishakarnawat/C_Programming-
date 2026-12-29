@@ -19,6 +19,11 @@ void InsertFirst(PPNODE head, int no)
 {
     PNODE newn = NULL;
 
+
+
+
+
+
     newn = (PNODE)malloc(sizeof(NODE));
 
     newn->data = no;
@@ -49,6 +54,7 @@ void Display(PNODE head)
     printf("NULL\n");
 }
 
+
 // Display largest digit of each element
 void DisplayLargestDigit(PNODE head)
 {
@@ -73,6 +79,8 @@ void DisplayLargestDigit(PNODE head)
             iNo = iNo / 10;
         }
 
+
+
         printf("Largest digit of %d is %d\n",
                head->data, iMax);
 
@@ -91,6 +99,8 @@ int main()
 
     Display(first);
 
+
+    
     DisplayLargestDigit(first);
 
     return EXIT_SUCCESS;
