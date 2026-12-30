@@ -3,7 +3,7 @@
 import java.io.*;
 import java.util.*;
 
-class program1
+class program39_1
 {
     public static void main(String A[]) throws Exception
     {
